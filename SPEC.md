@@ -4,8 +4,8 @@ BLP211 Mobil Programlama - Final Projesi
 
 | | |
 |---|---|
-| Elif Gündoğdu| |
-| 25380101025 | |
+| Ad Soyad | Elif Gündoğdu |
+| Öğrenci No | 25380101025 |
 | Uygulamanın adı | AbonelikRadarı |
 | Sürüm | 1.0 |
 | Tarih | 07.12.2026 |
